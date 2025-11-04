@@ -1,0 +1,30 @@
+{
+    "sections": [
+        {
+            "type": "text",
+            "content": {
+                "text": "Description 1",
+                "level": "h1"
+            }
+        },
+        {
+            "type": "code",
+            "content": {
+                "text": "console.log('Hello, world!');",
+                "language": "javascript"
+            }
+        },
+        {
+            "type": "image",
+            "content": {
+                "image": "https://via.placeholder.com/150"
+            }
+        },
+        {
+            "type": "markdown",
+            "content": {
+                "markdown": "## Description 3"
+            }
+        }
+    ]
+}
